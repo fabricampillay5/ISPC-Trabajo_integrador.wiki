@@ -52,17 +52,22 @@ Y añadiendo como información complementaria sobre la ley de protección de los
 
 **8.Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
 8. En este caso, el profesional que deja de prestar servicios a la empresa debe actuar de buena fe y de manera ética. Esto implica proporcionar toda la información útil recolectada durante el tiempo que brindó su servicio. Al compartir esta información, el profesional debe asegurarse de que el nuevo proveedor tenga un panorama claro y completo para facilitar una transición suave y minimizar cualquier interrupción en el funcionamiento normal de la empresa. Además, es importante cooperar con el nuevo proveedor durante el período de transición para asegurar que todas las operaciones sigan funcionando sin problemas y que la empresa no sufra perjuicios. Este enfoque no solo muestra profesionalismo, sino también respeto por el cliente y los colegas involucrados.
-
-evidencia 3 
+-
+-
+-
+evidencia 3
+-
+-
+-
 **1.Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 1.Todo archivo, registro o base de datos tanto publico como privado debe inscribirse en el registro habilitado por el organismo de control.
 el registro de archivos de datos debe comprender como mínimo las siguiente información:
 - nombre y domicilio del responsable, en este caso, la persona jurídica Allbreads.
 - características y finalidad del archivo: El registro de datos tiene como finalidad almacenar información sobre el stock y detalles del producto. Ademas de registrar tanto los movimientos realizados por compras por parte de la empresa a los distintos proveedores y las ventas realizadas a los distintos clientes.
 - dicha base de datos contara con informacion personal como datos personales tanto de clientes como proveedores dentro de los cuales podemos mencionar nombre y apellido, DNI, CUIT, razón social, email, domicilio.
-- el destino de los datos será de uso interno por parte de la empresa en sus distintos niveles gerenciales, teniendo la gerencia y altos rangos un acceso total a los datos para ser utilizados en futuras tomas de decisiones como puede ser: un análisis de los clientes mejor compradores a los cuales es de interés cuidar y ofrecerles un mejor servicio como mejorar el plazo de pago o el otorgamiento de clientes.
-Por otro lado también tendría un acceso más limitado por parte de los encargados de producción y los responsables de stock del depósito, donde contarán con acceso a los datos referidos a los movimientos de kilos vendidos y comprados, teniendo en cuenta en qué periodo de tiempo fueron realizados dichos movimientos para poder realizar informes internos de estacionalidad de productos o en qué productos se debería hacer más foco dado los movimientos de los mismo. 
-- el modo de interrelacionar la información registrada  se dará por los movimientos tanto de ventas como de compras por parte de la empresa los cuales arrojarán información sobre el stock disponible a la vez que nos proporciona información útil sobre los clientes y los proveedores.
+- el destino de los datos será de uso interno por parte de la empresa en sus distintos niveles gerenciales, teniendo la gerencia y altos rangos un acceso total a los datos para ser utilizados en futuras tomas de decisiones como puede ser: un análisis de los clientes mejor compradores a los cuales es de interés cuidar y ofrecerles un mejor servicio como mejorar el plazo de pago o el otorgamiento de descuentos.
+Por otro lado también tendría un acceso más limitado por parte de los encargados de producción y los responsables de stock del depósito, donde contarán con acceso a los datos referidos a los movimientos de kilos vendidos y comprados, teniendo en cuenta en qué periodo de tiempo fueron realizados dichos movimientos para poder realizar analisis internos de estacionalidad de productos o en qué productos se debería hacer más foco dado los movimientos de los mismo. 
+- el modo de interrelacionar la información registrada  se dará por los movimientos tanto de ventas como de compras por parte de la empresa los cuales arrojarán información sobre el stock disponible a la vez que nos proporciona información útil sobre los clientes (y sus demandas) y los proveedores (y las compras realizadas a ellos).
 - los medios utilizados para garantizar la seguridad de los datos será por medio de autenticación de usuarios mediante contraseñas, cifrado de archivos y copias de seguridad y recuperación para habilitar el acceso a los datos después de un error del sistema o si se dañan los datos. Están habilitados para el tratamiento de dicha información solamente las tres personas contratadas por la empresa para llevar a cabo la realización del programa. 
 - el tiempo de conservación de los datos referida a clientes y proveedores no podrá superar los 2 años.
 - tanto los proveedores como los clientes han dado su consentimiento para alojar la información (previamente nombrada) en nuestra base de datos pudiendo consultar a los responsables de la gerencia sobre dicha información y así poder corroborar que no se esté llevando un registro indebido de la información. 
@@ -95,9 +100,9 @@ bajo el supuesto que la empresa Allbreads ha sufrido un ataque de manera externa
 La empresa debe actuar rápidamente para identificar el incidente, consultar con expertos legales, notificar a las autoridades y cooperar a nivel internacional para mitigar los daños y buscar justicia.
 
 **6.Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
-6. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
+6.
 Artículo 9 de la ley establece que los responsables de bases de datos deben adoptar medidas técnicas y organizativas necesarias para garantizar la seguridad y confidencialidad de los datos personales, evitando su adulteración, pérdida, consulta o tratamiento no autorizado.
-para el desarrollo de dicho programa se ha optado entre los integrantes por implementar controles de acceso para asegurar que solo los tres desarrolladores del programa sean los autorizados para acceder a los datos personales, aplicando para ello el uso de contraseñas seguras, autenticación en dos pasos.
+Para el desarrollo de dicho programa se ha optado entre los integrantes por implementar controles de acceso para asegurar que solo los tres desarrolladores del programa sean los autorizados para acceder a los datos personales, aplicando para ello el uso de contraseñas seguras, autenticación en dos pasos.
 Otra medida optada por implementar ha sido realizar copias de seguridad periódicas de los datos personales asegurarse de que estas copias estén también protegidas contra accesos no autorizados. Las copias de seguridad deben almacenarse en ubicaciones seguras y diferentes de los sistemas principales.
 
 **7.Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
